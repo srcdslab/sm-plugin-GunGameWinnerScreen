@@ -5,7 +5,7 @@
 #include <ripext>
 #include <gungame>
 
-#define PLUGIN_VERSION "1.0.2"
+#define PLUGIN_VERSION "1.0.3"
 
 // Limits of the winner page push contract (README)
 #define MAX_RANKING 16
